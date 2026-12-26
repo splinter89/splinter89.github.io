@@ -1,11 +1,4 @@
 .DS_Store
-_site
 .sass-cache
+_site
 Gemfile.lock
-
-assets/cover_letter/*
-!assets/cover_letter/anton_cherniavskyi_cover_letter.tex
-
-assets/cv/*
-!assets/cv/anton_cherniavskyi_cv.tex
-!assets/cv/anton_cherniavskyi_cv.pdf
