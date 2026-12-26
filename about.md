@@ -51,7 +51,13 @@ and also
 <h2>Projects</h2>
 
 <ul>
-    <li><a target="_blank" href="https://github.com/splinter89/dotfiles">dotfiles</a> (powershell, python, autohotkey), my setup for Linux (Hyprland) and Windows: managed with chezmoi, with a restic backup strategy and post-quantum SSH</li>
+    <li><a target="_blank" href="https://github.com/splinter89/dotfiles">dotfiles</a> (powershell, python, autohotkey)&nbsp;&mdash; my setup for Linux and Windows</li>
+    <ul>
+      <li>Hyprland with ML4W and a clear boundary defined between the two</li>
+      <li>managed with chezmoi</li>
+      <li>a restic backup strategy</li>
+      <li>post-quantum SSH</li>
+    </ul>
     <li>recent pull requests</li>
     <ul>
         <li><a target="_blank" href="https://github.com/garethgeorge/backrest/pull/1497" rel="nofollow noopener">Backrest</a> (go), web UI for restic backups</li>
