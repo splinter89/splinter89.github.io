@@ -8,61 +8,51 @@ layout: page
 <p>
     Hi, my name is Anton.
     I love mathematics and programming&nbsp;&mdash; both are great to keep your mind sharp.
-    In my free time I enjoy reading software documentation and regular books, watching NBA and Formula&nbsp;1.
+    In my free time I enjoy reading software documentation and regular books, watching NBA and Formula&nbsp;1&nbsp;❤︎
 </p>
 
-<p>What I bring to a team:</p>
+<p>What tends to happen around me:</p>
 
 <ul>
-    <li>ambition for creating something new beyond the daily routine</li>
-    <li>❤︎ refactoring, no fear of legacy code</li>
-    <li>an absolute passion for learning</li>
-    <li>above-average stress resistance</li>
+    <li>legacy code gets refactored, without fear</li>
+    <li>bugs that make no sense get explained, even ticking time bombs that take years to surface after an unexpected user action or a weird overlap</li>
+    <li>UI/UX gets a helping hand from a backend developer, when asked</li>
+    <li>repeated questions turn into docs and tools</li>
+    <li>occasional Easter eggs appear out of nowhere</li>
+    <li>people laugh at jokes and enjoy a positive, inviting atmosphere</li>
+    <li>calmness prevails when production is on fire after yet another CVE</li>
 </ul>
-
-<p>I am always looking for ways to extend the following lists.</p>
 
 <h2>Skills</h2>
 
-<ul class="skill-list">
-    <li>PHP</li>
-    <ul>
-        <li>Laravel, Symfony components</li>
-        <li>PHPUnit, Codeception, PHPStan</li>
-        <li>Phing, Matomo, XHProf, ReactPHP/Ratchet</li>
-    </ul>
-    <li>GraphQL, REST</li>
-    <li>MySQL, Redis/Valkey, Sphinx Search, MS SQL</li>
-    <li>JavaScript&nbsp;&mdash; Vue.js, AngularJS, jQuery</li>
-    <li>CSS&nbsp;&mdash; Sass, SCSS</li>
-    <li>Docker, Ansible, AWS, DigitalOcean, Linux</li>
-    <li>Prometheus, Grafana</li>
-    <li>Claude Code</li>
-</ul>
-
-and also
+<p>I am a T-shaped developer: deep in the backend, comfortable across the rest of the stack. Most of my work falls into these areas:</p>
 
 <ul class="skill-list">
-    <li>Python (Keras), Go, Java, C++ (Qt), Pascal, Delphi, Lisp, Prolog, Asm, HDL, MDX</li>
-    <li>R, Matlab, LaTeX</li>
-    <li>Scrum/Kanban, Git, FreeBSD, etc.</li>
+    <li><strong>Business logic that must be right</strong>&nbsp;&mdash; billing, payments, bookings, calendars, and time zones</li>
+    <li><strong>AI coding agents</strong>&nbsp;&mdash; directing them while they do the high-volume work, and setting them up for a whole team to use safely</li>
+    <li><strong>APIs and integrations</strong>&nbsp;&mdash; designing them, documenting them, and connecting to other people's</li>
+    <li><strong>Databases</strong>&nbsp;&mdash; data modeling, migrations of live data, and performance tuning, including denormalization</li>
+    <li><strong>Modernizing old systems</strong>&nbsp;&mdash; step by step, while people keep using them</li>
+    <li><strong>Keeping things running</strong>&nbsp;&mdash; servers, monitoring, backups, and security</li>
+    <li><strong>Team processes that are worth the time</strong>&nbsp;&mdash; short and effective stand-ups, sprint planning that coordinates the work and sets a clear direction, and retrospectives that shine a light on important issues and end in a consensus</li>
 </ul>
+
+<p>
+    Programming languages are tools to me, and I enjoy picking up new ones.
+    So far I have used C++, Go, Java, JavaScript, PHP, Python, and R,
+    with short visits to Assembly, Lisp, and Prolog.
+    The full tech stack is in my <a target="_blank" href="/assets/cv/anton_cherniavskyi_cv.pdf">CV</a>.
+</p>
 
 <h2>Projects</h2>
 
 <ul>
     <li><a target="_blank" href="https://github.com/splinter89/dotfiles">dotfiles</a> (powershell, python, autohotkey)&nbsp;&mdash; my setup for Linux and Windows</li>
     <ul>
-      <li>Hyprland with ML4W and a clear boundary defined between the two</li>
+      <li>Hyprland and ML4W, with a strict boundary defined between the two</li>
       <li>managed with chezmoi</li>
       <li>a restic backup strategy</li>
       <li>post-quantum SSH</li>
-    </ul>
-    <li>recent pull requests</li>
-    <ul>
-        <li><a target="_blank" href="https://github.com/garethgeorge/backrest/pull/1497" rel="nofollow noopener">Backrest</a> (go), web UI for restic backups</li>
-        <li><a target="_blank" href="https://github.com/cmoskvitin/obsidian-prozen/pull/26" rel="nofollow noopener">ProZen</a> (typescript), plugin for Obsidian</li>
-        <li>Stop Smooth Scrolling (javascript), browser extension: <a target="_blank" href="https://github.com/gslin/stop-smooth-scrolling/pull/3" rel="nofollow noopener">bugfix</a>, <a target="_blank" href="https://github.com/gslin/stop-smooth-scrolling/pull/4" rel="nofollow noopener">path matching</a></li>
     </ul>
     <li><a target="_blank" href="https://github.com/splinter89/db-replication">Accommodation Booking System</a> (php, mysql)&nbsp;&mdash; master-slave and multi-master database replication (PSR-7, PSR-11, PSR-15)</li>
     <li><a target="_blank" href="https://github.com/splinter89/fingerprint-liveness-detection">Fingerprint Liveness Detection</a> (python)&nbsp;&mdash; feature extraction via CNN-RFW, classification using SVM and neural network models</li>
@@ -79,8 +69,8 @@ and also
         <li><a target="_blank" href="https://github.com/splinter89/expanders-in-powerlaw-graphs/blob/master/img_generator.py">images generator</a> (python)</li>
         <li><a target="_blank" href="https://github.com/splinter89/expanders-in-powerlaw-graphs/releases/download/presented/presentation.pdf">presentation</a> (pdf), <a target="_blank" href="https://github.com/splinter89/expanders-in-powerlaw-graphs/blob/presentation/presentation.tex">presentation sources</a> (tex)</li>
     </ul>
-    <li><a target="_blank" href="https://github.com/splinter89/scompiler">sCompiler</a> (qt)&nbsp;&mdash; basic parts of a compiler (lexical, syntactic, and semantic analysis) for the subset of C++ language using LR(1) grammar</li>
+    <li><a target="_blank" href="https://github.com/splinter89/scompiler">sCompiler</a> (Qt)&nbsp;&mdash; basic parts of a compiler (lexical, syntactic, and semantic analysis) for the subset of C++ language using LR(1) grammar</li>
     <li>datatrans.ua (php, mysql, now offline)&nbsp;&mdash; glossary of truck terminology, built with Laravel and Sphinx Search</li>
     <li><a target="_blank" href="https://codeception.com/" rel="nofollow noopener">Codeception</a> (php)&nbsp;&mdash; <a target="_blank" href="https://github.com/Codeception/Codeception/pull/1168" rel="nofollow noopener">dependency injection support</a> (<a target="_blank" href="https://github.com/Codeception/Codeception/commit/158224282c2b2caf4607c5f7d5e9a6f14259d801" rel="nofollow noopener">commit</a>), <a target="_blank" href="https://github.com/Codeception/Codeception/pull/1228" rel="nofollow noopener">PSR-4 autoloader</a>, <a target="_blank" href="https://github.com/Codeception/Codeception/commits?author=splinter89" rel="nofollow noopener">bugfixes and translation of the docs</a></li>
-    <li><a target="_blank" href="https://github.com/werwolf/ExLibris">ExLibris</a> (qt, mysql)&nbsp;&mdash; automated system for publishers, co-authored</li>
+    <li><a target="_blank" href="https://github.com/werwolf/ExLibris">ExLibris</a> (Qt, mysql)&nbsp;&mdash; automated system for publishers, co-authored</li>
 </ul>
