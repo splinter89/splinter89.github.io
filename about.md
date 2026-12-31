@@ -30,9 +30,9 @@ layout: page
 <ul class="skill-list">
     <li><strong>Business logic that must be right</strong>&nbsp;&mdash; billing, payments, bookings, calendars, and time zones</li>
     <li><strong>AI coding agents</strong>&nbsp;&mdash; directing them while they do the high-volume work, and setting them up for a whole team to use safely</li>
-    <li><strong>APIs and integrations</strong>&nbsp;&mdash; designing them, documenting them, and connecting to other people's</li>
+    <li><strong>APIs and integrations</strong>&nbsp;&mdash; designing, documenting, and connecting them to third-party services</li>
     <li><strong>Databases</strong>&nbsp;&mdash; data modeling, migrations of live data, and performance tuning, including denormalization</li>
-    <li><strong>Modernizing old systems</strong>&nbsp;&mdash; step by step, while people keep using them</li>
+    <li><strong>Modernizing old systems</strong>&nbsp;&mdash; step by step, without disrupting the people who use them</li>
     <li><strong>Keeping things running</strong>&nbsp;&mdash; servers, monitoring, backups, and security</li>
     <li><strong>Team processes that are worth the time</strong>&nbsp;&mdash; short and effective stand-ups, sprint planning that coordinates the work and sets a clear direction, and retrospectives that shine a light on important issues and end in a consensus</li>
 </ul>
@@ -41,7 +41,7 @@ layout: page
     Programming languages are tools to me, and I enjoy picking up new ones.
     So far I have used C++, Go, Java, JavaScript, PHP, Python, and R,
     with short visits to Assembly, Lisp, and Prolog.
-    The full tech stack is in my <a target="_blank" href="/assets/cv/anton_cherniavskyi_cv.pdf">CV</a>.
+    The full tech stack is in <a target="_blank" href="/assets/cv/anton_cherniavskyi_cv.pdf">my CV</a>.
 </p>
 
 <h2>Projects</h2>
